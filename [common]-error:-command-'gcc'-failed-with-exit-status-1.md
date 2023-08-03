@@ -1,6 +1,6 @@
 # Context
 ```Shell
-conda env create -f environment.yml
+$ conda env create -f environment.yml
 ```
 
 # Error
@@ -85,5 +85,5 @@ CondaEnvException: Pip failed
 
 # Solution
 ```Shell
-sudo apt-get install gcc
+$ sudo apt-get install gcc
 ```
