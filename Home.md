@@ -18,3 +18,5 @@
 - [Prediction module was not included in the git repository](https://github.com/ADS-Testing/Main/wiki/%5BSAMOTA%5D-Prediction-module-was-not-included-in-the-git-repository)
 
 # ADFuzz
+- [Gif generation script](https://github.com/ADS-Testing/Main/wiki/%5BFusED---Openpilot%5D-Gif-generation-script)
+- [Save metadata to txt](https://github.com/ADS-Testing/Main/wiki/%5BFusED---Openpilot%5D-Save-metadata-to-txt)
