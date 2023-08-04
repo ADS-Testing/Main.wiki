@@ -20,6 +20,14 @@ IndexError: index out of range
 ```
 
 # Solution
-```Shell
+In Carla 0.9.14 version, the vehicle name "vehicle.lincoln.mkz2017" was changed to "vehicle.lincoln.mkz_2017". You need to modify the line 449 in "king/proxy_simulator/renderer.py" as follows:
 
+Before modification:
+```python
+ego_bp = self.bp_library.filter("vehicle.lincoln.mkz2017")[0]
+```
+
+After modification:
+```python
+ego_bp = self.bp_library.filter("vehicle.lincoln.mkz_2017")[0]
 ```
