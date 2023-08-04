@@ -1,4 +1,4 @@
-Welcome to the Main wiki!
+# Common
 
 # KING 
 - [Carla terminates immediately](https://github.com/ADS-Testing/Main/wiki/%5BKing%5D-Carla-terminates-immediately)
