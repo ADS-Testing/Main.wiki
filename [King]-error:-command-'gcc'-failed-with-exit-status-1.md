@@ -85,5 +85,6 @@ CondaEnvException: Pip failed
 
 # Solution
 ```Shell
+$ sudo apt-get update
 $ sudo apt-get install gcc
 ```
