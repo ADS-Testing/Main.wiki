@@ -4,6 +4,7 @@
 # KING 
 - [Carla terminates immediately](https://github.com/ADS-Testing/Main/wiki/%5BKing%5D-Carla-terminates-immediately)
 - [CondaValueError: prefix already exists:](https://github.com/ADS-Testing/Main/wiki/%5BKing%5D-CondaValueError:-prefix-already-exists:)
+- [ego_bp = self.bp_library.filter("vehicle.lincoln.mkz2017")[0] IndexError: index out of range](https://github.com/ADS-Testing/Main/wiki/%5BKing%5D-ego_bp-=-self.bp_library.filter(%22vehicle.lincoln.mkz2017%22)%5B0%5D-IndexError:-index-out-of-range)
 - [error while loading shared libraries: libomp.so.5](https://github.com/ADS-Testing/Main/wiki/%5BKing%5D-error-while-loading-shared-libraries:-libomp.so.5)
 - [error: command 'gcc' failed with exit status 1](https://github.com/ADS-Testing/Main/wiki/%5BKing%5D-error:-command-'gcc'-failed-with-exit-status-1)
 - [Exception thrown: bind: Address already in use](https://github.com/ADS-Testing/Main/wiki/%5BKing%5D-Exception-thrown:-bind:-Address-already-in-use)
