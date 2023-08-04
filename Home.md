@@ -1,4 +1,5 @@
 # Common
+- [Dependency management using pipenv](https://github.com/ADS-Testing/Main/wiki/Dependency-management-using-pipenv)
 
 # KING 
 - [Carla terminates immediately](https://github.com/ADS-Testing/Main/wiki/%5BKing%5D-Carla-terminates-immediately)
@@ -13,6 +14,7 @@
 - [Unable to install gcc](https://github.com/ADS-Testing/Main/wiki/%5BKing%5D-Unable-to-install-gcc)
 
 # SAMOTA
-- 
+- [All of the fitness score values are displayed as 1000](https://github.com/ADS-Testing/Main/wiki/%5BSAMOTA%5D-All-of-the-fitness-score-values-are-displayed-as-1000)
+- [Prediction module was not included in the git repository](https://github.com/ADS-Testing/Main/wiki/%5BSAMOTA%5D-Prediction-module-was-not-included-in-the-git-repository)
 
 # ADFuzz
