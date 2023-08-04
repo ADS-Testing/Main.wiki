@@ -15,7 +15,7 @@ By referring to this [code](https://github.com/ADS-Testing/SAMOTA/blob/main/impl
 mkdir {PATH_OF_REPOSITORY}/SAMOTA/implementation/runner/Results
 ```
 
-# TO-BE
+# Intended outcome
 ```text
 08-04-2023 10:27:10 | Location(x=30.869696, y=-128.483841, z=0.242859)>DfC:0.0000,DfV:8.90,DfP:10.41,DfM:19.76,DT:35.13
 08-04-2023 10:27:11 | Location(x=30.869696, y=-128.483841, z=0.177575)>DfC:0.0000,DfV:8.90,DfP:10.41,DfM:19.76,DT:35.13
